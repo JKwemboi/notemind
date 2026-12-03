@@ -1,13 +1,13 @@
-# 🧠 NoteMind
+# NoteMind
 ### AI-Powered Intelligent Notebook Application
 
 **NoteMind** is a modern, AI-powered notebook application designed to transform how people capture, organize, search, and interact with information.
 
 Built with **Flutter and Dart**, the project aims to deliver a seamless cross-platform experience enhanced by artificial intelligence, intelligent search, and personalized learning tools.
 
-> 🚧 **Status:** Currently in development.
+>  **Status:** Currently in development.
 
-## ✨ Features
+##  Features
 
 - 📝 **Smart Note-Taking:** Create, edit, organize, and manage notes.
 - 📚 **Notebook Organization:** Group notes using notebooks, folders, and tags.
@@ -19,7 +19,7 @@ Built with **Flutter and Dart**, the project aims to deliver a seamless cross-pl
 - 📱 **Cross-Platform Support:** Target Android, iOS, web, and desktop.
 - 🔌 **Offline Functionality:** Access locally stored notes without an internet connection.
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Technology | Application |
 |---|---|
@@ -36,7 +36,7 @@ Built with **Flutter and Dart**, the project aims to deliver a seamless cross-pl
 
 *Technologies will be integrated progressively as development advances.*
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```text
                  NOTEMIND
